@@ -1,0 +1,13 @@
+3 7 Dmin 3 status 0 0.01 s
+4 8 Dmin 18 status 0 0.02 s
+4 9 Dmin 12 status 0 41.09 s
+3 10 D<= 2 status 2 45.91 s
+4 11 D<= 3 status 2 0.58 s
+5 11 D<= 4 status 2 1.39 s
+PASS
+witness r=3 n=7 maxdeg=3 edges=7 non-2-colorable OK
+witness r=4 n=8 maxdeg=18 edges=35 non-2-colorable OK
+witness r=4 n=9 maxdeg=12 edges=27 non-2-colorable OK
+alt brute force (3,7,D<=2): none OK
+negative controls OK
+PASS
