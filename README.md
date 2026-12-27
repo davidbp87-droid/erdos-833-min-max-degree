@@ -13,6 +13,14 @@ r-uniform hypergraph on n vertices. Exact ILP (HiGHS via scipy, optimality
 solver-trusted, declared) gives:
 D(3,7)=3, D(4,8)=18, D(4,9)=12,
 with witnesses in data/table.json (7, 35 and 27 edges respectively).
+D(4,8)=18 also follows by hand (pointed out in the Erdős Problem a
+Day review sjhjcl, 2026-12-27): a non-2-colorable 4-uniform
+hypergraph on 8 vertices must contain, for each of the 35
+partitions of the vertex set into two 4-sets, at least one of the
+two sides as an edge, so it has at least 35 edges; hence some
+vertex has degree at least ceil(4*35/8)=18, and the witness
+(35 edges, maximum degree 18) attains it. D(4,9)>=12 still rests
+on the solver.
 Also infeasible (solver-trusted): no non-2-colorable example with
 (r,n,max-degree) = (3,10,<=2), (4,11,<=3), (5,11,<=4). No claim for other
 (r,n); D(r,n) for larger n was not determined.

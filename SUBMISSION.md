@@ -2,8 +2,10 @@
 
 Claim (partial result, exact finite computation): D(r,n), the minimum
 possible maximum degree of a non-2-colorable r-uniform hypergraph on n
-vertices, satisfies D(3,7)=3, D(4,8)=18, D(4,9)=12 (ILP optimality
-solver-trusted, witnesses in repository), and no non-2-colorable example
+vertices, satisfies D(3,7)=3, D(4,8)=18, D(4,9)=12 (witnesses in repository;
+D(4,8)=18 by the 35-partition counting argument in README,
+added 2026-12-27 after review sjhjcl; other ILP optimality
+solver-trusted), and no non-2-colorable example
 exists with (r,n,max-degree)=(3,10,<=2),(4,11,<=3),(5,11,<=4). No claim
 for other (r,n). #833 in substance is Erdos-Lovasz (1975); this finite
 table is not a complete solution and not prize-eligible.
